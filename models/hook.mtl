@@ -1,0 +1,79 @@
+# Blender 4.3.2 MTL File: 'None'
+# www.blender.org
+
+newmtl Bandage
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Bandage_baseColor.jpeg
+map_Bump -bm 1.000000 C:/Bandage_normal.png
+
+newmtl Hook
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Hook_baseColor.jpeg
+map_Bump -bm 1.000000 C:/Hook_normal.png
+
+newmtl Metal
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Metal_baseColor.jpeg
+map_Bump -bm 1.000000 C:/Metal_normal.png
+
+newmtl Rope
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Rope_baseColor.jpeg
+map_Bump -bm 1.000000 C:/Rope_normal.png
+
+newmtl Wood
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Wood_baseColor.jpeg
+map_Bump -bm 1.000000 C:/Wood_normal.png
+
+newmtl Wood2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Wood2_baseColor.jpeg
+map_Bump -bm 1.000000 C:/Wood2_normal.png
+
+newmtl lambert1
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/lambert1_baseColor.jpeg
+map_Bump -bm 1.000000 C:/lambert1_normal.png

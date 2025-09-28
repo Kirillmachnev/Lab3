@@ -1,0 +1,32 @@
+# Файлы Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.db
+ipch/
+*.ipch
+*.aps
+*.ncb
+*.opendb
+
+# Файлы сборки
+build/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+
+# Системные файлы
+Thumbs.db
+.DS_Store

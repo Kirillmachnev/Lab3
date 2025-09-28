@@ -1,0 +1,11 @@
+Model Information:
+* title:	Sacrificial Hook
+* source:	https://sketchfab.com/3d-models/sacrificial-hook-a00836bcf751467d964cf19d9934407a
+* author:	Alex Kenyon (https://sketchfab.com/KennersEd)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Sacrificial Hook" (https://sketchfab.com/3d-models/sacrificial-hook-a00836bcf751467d964cf19d9934407a) by Alex Kenyon (https://sketchfab.com/KennersEd) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
